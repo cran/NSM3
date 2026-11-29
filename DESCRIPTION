@@ -1,7 +1,7 @@
 Package: NSM3
 Type: Package
-Version: 1.20
-Date: 2025-07-12
+Version: 1.20.1
+Date: 2026-11-27
 Title: Functions and Datasets to Accompany Hollander, Wolfe, and
         Chicken - Nonparametric Statistical Methods, Third Edition
 Authors@R: c(
@@ -28,5 +28,5 @@ Author: Grant Schneider [aut, cre],
   Eric Chicken [aut],
   Rachel Becvarik [aut]
 Maintainer: Grant Schneider <gschneidz@gmail.com>
-Packaged: 2025-07-13 00:35:08 UTC; drg
-Date/Publication: 2025-07-13 02:40:03 UTC
+Packaged: 2026-11-29 20:44:50 UTC; root
+Date/Publication: 2026-11-29 22:00:02 UTC

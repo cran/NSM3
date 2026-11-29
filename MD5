@@ -1,6 +1,6 @@
-87aa853dfe8dd2c7e8ab9adafa0cde86 *DESCRIPTION
+88bba3e435941fb98daf06f054f2acd8 *DESCRIPTION
 69e06f2d6e0133ffe9e567e4581246ce *NAMESPACE
-68d87497aca603adba4060cae28a713a *NEWS.md
+82c902b9d045039ad5a956d92843b361 *NEWS.md
 40033ce5c54a236d936c2fc5dbae3fb5 *R/CorrUpperBound.R
 aead07cf6fc276543f2d9d70ff2ab57a *R/HoeffD.R
 fb3baf162bf3676ad000c958a4dda0da *R/HollBivSym.R
@@ -51,12 +51,12 @@ cecb4a889db192c217d4e98464602b90 *R/ferg.df.R
 067ca73ba66603f32cc7da42cd2a0a32 *R/newbet.R
 30c0d873e2ae4d292d4867b4cdbf6f96 *R/owa.R
 37ef8908cb3cb0d443f9a85738a63e4a *R/p.mc.R
-156035fc591c6593255dc36dea814493 *R/pAnsBrad.R
+960b4357077d72f1a4a8203d75a7fa46 *R/pAnsBrad.R
 8fce4c9523a4291f8bb10cd0b0d76a2e *R/pBohnWolfe.R
 be97110f42d7ec3840de03f6099c733e *R/pDurSkiMa.R
 3aa268baba69ab845ad0322ad002a9ef *R/pFligPoli.R
 0f870104481be3bd906f761be8877d03 *R/pFrd.R
-f8f53e51a37e65cbeb1d088a2b26336f *R/pHaySton.R
+b615f1bb7b3031a70809afcf1b03c77f *R/pHaySton.R
 f2fd0848982452597958bc0d588cb023 *R/pHayStonLSA.R
 52c43f3d23d0a6349a009aa987bbcaf4 *R/pHoeff.R
 ccacf0826fe8109a9591b0eee0ed9ae9 *R/pHollBivSym.R
@@ -68,7 +68,7 @@ dd700c841aa329416ae6d555f9661c22 *R/pKolSmirn.R
 3721b2455decadb60b46af0d2310e6b0 *R/pMaxCorrNor.R
 7c93da42bca9c93c04a7db485123cc8a *R/pNDWol.R
 8f8aaf2f9def5c28468bf2a77bc27c7f *R/pNWWM.R
-067b648915c51e2711aca9896b114edf *R/pPage.R
+0910bed3bcec5fea00a42dbac49fc1a9 *R/pPage.R
 a2da910733ee8c654f0828e9f4e62c2c *R/pPairedWilcoxon.R
 8516bb6b5b56df3eae2ff35ffb27941a *R/pRangeNor.R
 170a83c319ae7f74042c46d55cad4dbc *R/pSDCFlig.R
